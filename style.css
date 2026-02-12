@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: transparent; /* 窗口背景透明 */
+    font-family: sans-serif;
+}
+
+#garden {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* 植物的渲染逻辑：正片叠底去除白背景 */
+.plant {
+    position: absolute;
+    mix-blend-mode: multiply; 
+    transition: transform 1s ease-out;
+}
+
+#ui {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    -webkit-app-region: drag; /* 允许点击 UI 区域拖动窗口 */
+}
